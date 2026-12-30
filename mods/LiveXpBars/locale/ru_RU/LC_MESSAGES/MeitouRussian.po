@@ -1,0 +1,180 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Skill level colours"
+msgstr "Цвета уровней навыков"
+
+msgid "Colour of skill values in this range, #RRGGBB. Above 100 happens only with an equipment bonus."
+msgstr "Цвет навыков в этом диапазоне, #RRGGBB. Выше 100 происходит только с бонусом за оборудование."
+
+msgid "skin - as the game draws it, auto - interface theme, or #RRGGBB."
+msgstr "Кожа — как рисует игра, авто — тема интерфейса, или #RRGGBB."
+
+msgid "When their colouring is off. skin - as the game draws it, auto - interface theme, or #RRGGBB."
+msgstr "Когда их окраска выключена. Кожа — как рисует игра, авто — тема интерфейса, или #RRGGBB."
+
+msgid "The hint in the setup mode, SHIFT+B. skin - as the game draws it, auto - interface theme, or #RRGGBB."
+msgstr "Подсказка в режиме настройки, SHIFT+B. Кожа — как рисует игра, авто — тема интерфейса, или #RRGGBB."
+
+msgid "Under the bars, where the ground is light. none - no background, game - the game's panel with a frame, or #RRGGBB."
+msgstr "Под брусьями, где земля светлая. no - no background, game - панель игры с рамкой, или #RRGGBB."
+
+msgid "Width of a row: the skill name, level and percentage come first, the rest goes to the bar. The position is set with SHIFT+B."
+msgstr "Ширина строки: имя навыка, уровень и процент идут первыми, остальное идет в планку. Позиция устанавливается с SHIFT+B."
+
+msgid "Width of the skill name column: the level starts right after it. Smaller - the level moves closer to the name; too small cuts long names."
+msgstr "Ширина колонки имен навыков: уровень начинается сразу после нее. Меньше — уровень смещается ближе к названию; слишком малые вырезают длинные имена."
+
+msgid "Enabled"
+msgstr "Включено"
+
+msgid "Bars of the skills being trained right now. SHIFT+B - move them."
+msgstr "Бары навыков, которые тренируются прямо сейчас. SHIFT+B - переместить их."
+
+msgid "Hold, seconds"
+msgstr "Время показа, с"
+
+msgid "How long a bar stays after experience is gained. Without it a bar would only blink."
+msgstr "Как долго бар остается после получения опыта? Без него бар только моргнул бы."
+
+msgid "Fade in, seconds"
+msgstr "Появление, с"
+
+msgid "How long a bar takes to appear."
+msgstr "Сколько времени занимает появление бара?"
+
+msgid "Fade out, seconds"
+msgstr "Исчезновение, с"
+
+msgid "How long a bar takes to fade after the hold time is over."
+msgstr "Сколько времени занимает бар, чтобы исчезнуть после того, как время ожидания закончилось?"
+
+msgid "Keep trained skills on screen"
+msgstr "Показывать тренируемые навыки"
+
+msgid "A skill that gained experience stays on screen until another character is selected. Off - it fades after the hold time."
+msgstr "Навык, который приобрел опыт, остается на экране до тех пор, пока не будет выбран другой персонаж. Выключено - оно исчезает после задержки времени."
+
+msgid "Hide when several are selected"
+msgstr "Спрячьтесь, когда выбрано несколько"
+
+msgid "Each character trains their own skills - with several selected the bars would be a mess."
+msgstr "Каждый персонаж тренирует свои навыки - с несколькими выбранными барами будет беспорядок."
+
+msgid "Hide with the interface"
+msgstr "Спрячьтесь с интерфейсом"
+
+msgid "Hide the bars together with the game interface, F7. Off - the bars stay when the interface is hidden."
+msgstr "Спрячьте бары вместе с игровым интерфейсом F7. Выключено - бары остаются, когда интерфейс скрыт."
+
+msgid "Space between rows, px"
+msgstr "Пространство между рядами, px"
+
+msgid "Extra space between the rows of the bars. Below zero - the rows move closer."
+msgstr "Дополнительное пространство между рядами баров. Ниже нуля — ряды сближаются."
+
+msgid "Skill name column, px"
+msgstr "Ширина столбца навыков, пикс."
+
+msgid "Space between columns, px"
+msgstr "Пространство между колоннами, px"
+
+msgid "Space between the name, the level, the percentage and the bar. Below zero - the columns move closer together."
+msgstr "Пространство между именем, уровнем, процентом и баром. Ниже нуля — колонны сближаются."
+
+msgid "Row width, px"
+msgstr "Ширина рядов, px"
+
+msgid "Colour the level"
+msgstr "Окрасить уровень"
+
+msgid "Colour the skill level by its value, with the level colours below."
+msgstr "Окрашивайте уровень мастерства по его значению, с цветами уровня ниже."
+
+msgid "Colour the percentage"
+msgstr "Цвет в процентах"
+
+msgid "Colour the percentage by progress to the next level: dim at the start, bright near the level."
+msgstr "Окрашивайте процент по ходу движения на следующий уровень: тусклый на старте, яркий вблизи уровня."
+
+msgid "Left"
+msgstr "Левый"
+
+msgid "Top"
+msgstr "Топ"
+
+msgid "Smooth colours"
+msgstr "Гладкие цвета"
+
+msgid "Colours of the level, percentage and fill blend smoothly between the level steps below. Off - they change once every ten."
+msgstr "Цвета уровня, процента и заполнения плавно смешиваются между уровнями ниже. Выключено — они меняются раз в десять."
+
+msgid "Skill name"
+msgstr "Название навыка"
+
+msgid "Level and percentage"
+msgstr "Уровень и процент"
+
+msgid "Hint"
+msgstr "подсказка"
+
+msgid "Bar fill"
+msgstr "Бар заполнил"
+
+msgid "value - by progress, like the percentage, skin - as the game draws it, or #RRGGBB."
+msgstr "значение — по прогрессу, как процент, кожа — как игра рисует его, или #RRGGBB."
+
+msgid "Background"
+msgstr "Предыстория"
+
+msgid "Background opacity"
+msgstr "Справочная непрозрачность"
+
+msgid "0 - transparent, 1 - solid. 0.5 to 0.7 - the text reads well and the world still shows through."
+msgstr "0 — прозрачная, 1 — сплошная. 0.5 то 0.7 - текст читается хорошо, и мир все еще показывает насквозь."
+
+msgid "Above 100"
+msgstr "Выше 100"
+
+msgid "Detailed log"
+msgstr "Детальный журнал"
+
+msgid "Who is selected, how many characters are selected and how many skills are growing, in the mod log."
+msgstr "Кто выбран, сколько персонажей выбрано и сколько навыков растет, в журнале модов."
+
+msgid "Drag to place. SHIFT+B when done."
+msgstr "Отправляйтесь на место. SHIFT+B Когда закончите."
+
+
+
+msgid "Place the bars"
+msgstr "Поместите бары"
+
+msgid "Heavy weapons"
+msgstr "Тяжелое вооружение"
+
+msgid "Melee attack"
+msgstr "Атака в ближнем бою"
+
+msgid "Melee defence"
+msgstr "Защита в ближнем бою"
+
+msgid "Martial arts"
+msgstr "Боевые искусства"
+
+msgid "Precision shooting"
+msgstr "Точная стрельба"
+
+msgid "Field medic"
+msgstr "Полевой медик"
+
+msgid "Weapon smith"
+msgstr "Оружейный кузнец"
+
+msgid "Armour smith"
+msgstr "оружейный кузнец"
+
+msgid "Crossbow smith"
+msgstr "Кузнечный кузнец"

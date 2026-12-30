@@ -13,6 +13,7 @@ public sealed class LiveXpBarsMod : IMod
 {
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         if (OriginalFolder.Find(context) is { } original) context.AddTranslations("live_xp_bars", original);
 
         var settings = new BarSettings();
